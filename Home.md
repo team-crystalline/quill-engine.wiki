@@ -1,5 +1,5 @@
-Sonic Shift is an open-source Sonic the Hedgehog fan game created in Godot.
+Sonic Shift is an open-source Sonic the Hedgehog fan game created in Godot. In this isekai-style game, the player is transported into the Sonic universe and assumes the role of an existing character, based on a personality test. Their task is to learn new abilities in order to stop Dr. Eggman's latest scheme to conquer the world, and get back home. Sonic Shift is primarily inspired by the Dreamcast era of Sonic games, and will embrace momentum-styled play and earning momentum.
 
 > ## Disclaimer
 >
-> This game is a fan-made project and is not affiliated with or endorsed by SEGA. All Sonic the Hedgehog characters and related intellectual property are owned by Sonic Team, a subsidiary of SEGA. This game is provided free of charge and is intended solely for non-commercial entertainment purposes.
+> This game is a non-commercial, fan-made project created by Team Crystalline and is not affiliated with, endorsed, or sponsored by SEGA or Sonic Team. The Sonic the Hedgehog characters, logos, and related intellectual property are owned by Sonic Team (a subsidiary of SEGA) and are used under fair use provisions for non-commercial, transformative purposes. This game is provided free of charge and is intended for entertainment purposes only. No profit is being made from this game, and it is not intended to infringe on SEGA's rights or compete with official Sonic the Hedgehog products.
