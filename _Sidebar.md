@@ -1,0 +1,6 @@
+- [Home](https://github.com/team-crystalline/sonic-shift/wiki)
+- [News](https://github.com/team-crystalline/sonic-shift/wiki/News)
+- [Story](https://github.com/team-crystalline/sonic-shift/wiki/Story)
+- [Levels](https://github.com/team-crystalline/sonic-shift/wiki/Levels)
+- [Characters](https://github.com/team-crystalline/sonic-shift/wiki/Characters)
+- [Chao](https://github.com/team-crystalline/sonic-shift/wiki/Chao-System)
