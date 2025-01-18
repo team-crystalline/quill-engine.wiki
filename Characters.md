@@ -10,6 +10,8 @@ Images are placeholders currently.
 |-------------|-------|---------|
 | Cool        | Speed | Hedgehog|
 
+Sonic the Hedgehog is renowned as the fastest creature on the planet. His incredible ability to gain momentum allows him to turn the laws of physics into mere suggestions, enabling him to run on water, scale walls and ceilings, and launch himself to astonishing heights. Almost nothing can stand in Sonic's way when he gets moving— except for going underwater, that is.
+
 ## Tails
 <img src="https://file.garden/ZVTc18PdJFNCIggU/Sonic%20Characters/Tails" height="256px">
 
