@@ -1,30 +1,75 @@
-Probably should have made this first! A page for the characters.
+There are 8 planned playable characters, and several NPCs.
+
+Images are placeholders currently.
 # Playable Characters
 ## Sonic
-Sonic's section.
+<img src="https://file.garden/ZVTc18PdJFNCIggU/Sonic%20Characters/Sonic" height="256px">
+
+
+| Personality | Skill | Species |
+|-------------|-------|---------|
+| Cool        | Speed | Hedgehog|
 
 ## Tails
-Tails' section.
+<img src="https://file.garden/ZVTc18PdJFNCIggU/Sonic%20Characters/Tails" height="256px">
+
+
+| Personality | Skill | Species |
+|-------------|-------|---------|
+| Loyal       | Flight| Fox     |
 
 ## Knuckles
-Knuckles' section.
+<img src="https://file.garden/ZVTc18PdJFNCIggU/Sonic%20Characters/Knuckles" height="256px">
+
+
+| Personality | Skill | Species |
+|-------------|-------|---------|
+| Protective  | Power | Echidna |
 
 ## Amy Rose
-Amy's section.
+<img src="https://file.garden/ZVTc18PdJFNCIggU/Sonic%20Characters/Amy" height="256px">
+
+
+| Personality | Skill | Species |
+|-------------|-------|---------|
+| Sweet       | Power | Hedgehog|
 
 ## Rouge
-Rouge's section.
+<img src="https://file.garden/ZVTc18PdJFNCIggU/Sonic%20Characters/Rouge" height="256px">
+
+
+| Personality | Skill | Species |
+|-------------|---------|---------|
+| Cunning     | Stealth | Bat     |
 
 ## Shadow
-Shadow's section.
+<img src="https://file.garden/ZVTc18PdJFNCIggU/Sonic%20Characters/Shadow" height="256px">
+
+
+| Personality | Skill | Species |
+|-------------|-------|---------|
+| Fearless    | Speed | Hedgehog|
 
 ## Silver
-Silver's section.
+<img src="https://file.garden/ZVTc18PdJFNCIggU/Sonic%20Characters/Silver" height="256px">
+
+
+| Personality | Skill         | Species |
+|-------------|---------------|---------|
+| Determined  | Psychokinesis | Hedgehog|
 
 ## Blaze
-Blaze's section.
+<img src="https://file.garden/ZVTc18PdJFNCIggU/Sonic%20Characters/Blaze" height="256px">
+
+
+| Personality | Skill       | Species |
+|-------------|-------------|---------|
+| Regal       | Pyrokinesis | Cat     |
 
 # Non-Playable characters
+## Doctor Eggman
+The section for Doctor Eggman.
+
 ## Cream, Cheese, and Vanilla
 The section for Cream, Vanilla and Cheese.
 
