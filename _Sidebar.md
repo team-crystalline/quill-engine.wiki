@@ -1,2 +1,4 @@
 - [Home](https://github.com/team-crystalline/sonic-shift/wiki)
 - [News](https://github.com/team-crystalline/sonic-shift/wiki/News)
+- [Controls](https://github.com/team-crystalline/sonic-shift/wiki/Controls)
+- [Physics](https://github.com/team-crystalline/sonic-shift/wiki/Physics)
